@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PawPal makes it easy to book trusted, reliable dog walks.">
+  <meta name="theme-color" content="#f6f6f3">
+  <title>PawPal — Better walks. Happier dogs.</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="PawPal home">
+        <span class="brand-mark" aria-hidden="true">P</span>
+        <span>PawPal<span class="brand-period">.</span></span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#services">Our services</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#booking">Book a walk</a>
+      </nav>
+
+      <a class="header-cta" href="#booking">Get started <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> THE WALK THEY WAIT FOR</p>
+          <h1 id="hero-heading">Good dogs deserve <span>great walks.</span></h1>
+          <p class="hero-description">A little fresh air, a lot of tail wags. Book a trusted local walker and give your best friend a day worth sniffing about.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#booking">Book a walk <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#services">Explore services <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="hero-proof">
+            <div class="proof-avatars" aria-hidden="true"><span>🐶</span><span>🐕</span><span>🐩</span></div>
+            <p><strong>More walks. More joy.</strong><br><span>Made for the four-legged family.</span></p>
+          </div>
+        </div>
+
+        <div class="hero-art" role="img" aria-label="Illustration of a happy dog enjoying a walk">
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <div class="art-note note-top"><span class="note-icon">✳</span> OUTSIDE IS CALLING</div>
+          <div class="dog-illustration" aria-hidden="true">
+            <div class="dog-shadow"></div>
+            <div class="dog-tail"></div>
+            <div class="dog-body"></div>
+            <div class="dog-neck"></div>
+            <div class="dog-head"></div>
+            <div class="dog-ear ear-left"></div>
+            <div class="dog-ear ear-right"></div>
+            <div class="dog-muzzle"></div>
+            <div class="dog-eye eye-left"></div>
+            <div class="dog-eye eye-right"></div>
+            <div class="dog-nose"></div>
+            <div class="dog-leg leg-one"></div>
+            <div class="dog-leg leg-two"></div>
+            <div class="dog-leg leg-three"></div>
+            <div class="dog-leg leg-four"></div>
+            <div class="dog-collar"></div>
+          </div>
+          <div class="art-note note-bottom"><span aria-hidden="true">✦</span> HAPPY PAWS, EVERY DAY</div>
+          <span class="art-spark spark-one" aria-hidden="true">✳</span>
+          <span class="art-spark spark-two" aria-hidden="true">✦</span>
+          <span class="art-spark spark-three" aria-hidden="true">·</span>
+        </div>
+      </div>
+      <div class="hero-bottom container">
+        <span>WALKS THAT FIT YOUR ROUTINE</span>
+        <span class="hero-bottom-rule"></span>
+        <span>CARE THAT FEELS LIKE HOME</span>
+      </div>
+    </section>
+
+    <section class="services section-space" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> PICK THEIR PACE</p>
+            <h2 id="services-heading">A walk for every <span>kind of wag.</span></h2>
+          </div>
+          <p class="section-intro">From quick neighbourhood strolls to longer adventures, find the right fit for your pup.</p>
+        </div>
+
+        <div class="service-toolbar">
+          <label class="search-box" for="service-search">
+            <span aria-hidden="true">⌕</span>
+            <input id="service-search" type="search" placeholder="Find a walk..." autocomplete="off" aria-label="Search dog walking services">
+          </label>
+          <span class="service-count" id="service-count" aria-live="polite">3 services available</span>
+        </div>
+        <ul class="services-list" data-testid="services-list" aria-live="polite" aria-label="Available dog walking services"></ul>
+      </div>
+    </section>
+
+    <section class="how-section section-space" id="how-it-works" aria-labelledby="how-heading">
+      <div class="container how-layout">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> EASY AS A WALK IN THE PARK</p>
+          <h2 id="how-heading">Three little steps.<br><span>One happy pup.</span></h2>
+          <p class="section-intro">Getting your dog out and about should be the easiest part of your day.</p>
+          <a class="text-link" href="#booking">Let's plan their walk <span aria-hidden="true">→</span></a>
+        </div>
+        <ol class="steps-list">
+          <li><span class="step-number">01</span><div><h3>Choose their walk</h3><p>Pick a service that suits your dog's energy and routine.</p></div><span class="step-arrow" aria-hidden="true">↗</span></li>
+          <li><span class="step-number">02</span><div><h3>Send your request</h3><p>Tell us a little about you and choose a preferred date.</p></div><span class="step-arrow" aria-hidden="true">↗</span></li>
+          <li><span class="step-number">03</span><div><h3>Let the fun begin</h3><p>We'll be in touch to confirm the details of the walk.</p></div><span class="step-arrow" aria-hidden="true">↗</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="booking-section section-space" id="booking" aria-labelledby="booking-heading">
+      <div class="container booking-layout">
+        <div class="booking-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> THEIR NEXT ADVENTURE STARTS HERE</p>
+          <h2 id="booking-heading">Ready, set, <span>walk.</span></h2>
+          <p>Share a few details and we'll take it from there. Your dog's next favourite part of the day is just around the corner.</p>
+          <div class="booking-aside">
+            <span class="aside-symbol" aria-hidden="true">✳</span>
+            <p><strong>Every great day starts outdoors.</strong><br>Let's make room for more of them.</p>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <div class="form-card-heading">
+            <div><p class="eyebrow">PAWPAL BOOKING</p><h3>Request a walk</h3></div>
+            <span class="form-step">01 / 01</span>
+          </div>
+
+          <div class="loading-indicator" data-testid="loading-indicator" role="status" aria-live="polite" hidden>
+            <span class="spinner" aria-hidden="true"></span>
+            <span>Sending your request…</span>
+          </div>
+
+          <form id="booking-form" class="booking-form" novalidate>
+            <div class="form-field">
+              <label for="name">Your full name <span aria-hidden="true">*</span></label>
+              <input type="text" id="name" name="name" autocomplete="name" placeholder="e.g. Alex Morgan" aria-required="true" aria-describedby="name-error">
+              <span class="field-error" id="name-error" role="alert"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="email">Email address <span aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" aria-required="true" aria-describedby="email-error">
+              <span class="field-error" id="email-error" role="alert"></span>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="service">Choose a service <span aria-hidden="true">*</span></label>
+                <select id="service" name="service" aria-required="true" aria-describedby="service-error">
+                  <option value="">Select a walk</option>
+                  <option value="basic-walk">Basic Walk · 30 min</option>
+                  <option value="extended-walk">Extended Walk · 60 min</option>
+                  <option value="puppy-visit">Puppy Visit · 20 min</option>
+                </select>
+                <span class="field-error" id="service-error" role="alert"></span>
+              </div>
+              <div class="form-field">
+                <label for="date">Preferred date <span aria-hidden="true">*</span></label>
+                <input type="date" id="date" name="date" aria-required="true" aria-describedby="date-error">
+                <span class="field-error" id="date-error" role="alert"></span>
+              </div>
+            </div>
+
+            <button type="submit" class="button button-dark submit-button" aria-label="Submit dog walking booking request">
+              <span>Request booking</span><span aria-hidden="true">↗</span>
+            </button>
+            <p class="form-footnote">By submitting, you’re asking PawPal to contact you about this walk.</p>
+          </form>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer-main">
+      <a class="brand footer-brand" href="#home" aria-label="PawPal home"><span class="brand-mark" aria-hidden="true">P</span><span>PawPal<span class="brand-period">.</span></span></a>
+      <p>More fresh air. More happy paws.</p>
+      <a class="footer-email" href="mailto:hello@pawpal.example">hello@pawpal.example <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 PawPal Dog Walking. All rights reserved.</span><a href="#home">Back to top ↑</a></div>
+  </footer>
+</body>
+</html>
