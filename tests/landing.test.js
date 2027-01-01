@@ -13,6 +13,14 @@ function loadPage() {
   return new JSDOM(html, { runScripts: 'dangerously', url: 'http://localhost/' });
 }
 
+
+function futureDateStr() {
+  const d = new Date();
+  d.setDate(d.getDate() + 7);
+  return d.toISOString().slice(0, 10);
+}
+
+
 function submitEvent(win) {
   return new win.Event('submit', { bubbles: true, cancelable: true });
 }
@@ -74,7 +82,7 @@ describe('Unhappy Path — Edge Cases', () => {
     doc.querySelector('#name').value = 'John';
     doc.querySelector('#email').value = 'not-an-email';
     doc.querySelector('#service').value = 'basic-walk';
-    doc.querySelector('#date').value = '2026-12-31';
+    doc.querySelector('#date').value = futureDateStr();
     const event = submitEvent(dom.window);
     form.dispatchEvent(event);
     expect(event.defaultPrevented).toBe(true);
@@ -116,7 +124,7 @@ describe('NFR — Security', () => {
     doc.querySelector('#name').value = '<script>alert("xss")</script>John';
     doc.querySelector('#email').value = 'john@example.com';
     doc.querySelector('#service').value = 'basic-walk';
-    doc.querySelector('#date').value = '2026-12-31';
+    doc.querySelector('#date').value = futureDateStr();
     form.dispatchEvent(submitEvent(dom.window));
 
     expect(dom.window.__appState).toBeDefined();
@@ -139,7 +147,7 @@ describe('NFR — Telemetry', () => {
     doc.querySelector('#name').value = 'John Doe';
     doc.querySelector('#email').value = 'john@example.com';
     doc.querySelector('#service').value = 'basic-walk';
-    doc.querySelector('#date').value = '2026-12-31';
+    doc.querySelector('#date').value = futureDateStr();
     form.dispatchEvent(submitEvent(dom.window));
 
     expect(logSpy).toHaveBeenCalledWith(
